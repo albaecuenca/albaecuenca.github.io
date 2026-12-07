@@ -53,7 +53,7 @@ params:
     profileMode:
           enabled: true
           title: Alba Cuenca
-          subtitle: "Hi there! I'm Alba Cuenca, I'm an argentinian logician, and I'm also a PhD Candidate and Assistant Lecturer at Monash University, Australia. I work on epistemic logics, in particular, non-classical ways to dealing with epistemic modalities. My research interests includes epistemic logics, modal logics and conditionals."
+          subtitle: "Hi there! I'm Alba Cuenca, I'm an argentinian logician, I've completed my PhD at Monash University, Australia, and I'm currently a Teaching Associate at Monash. I work on epistemic logics, in particular, non-classical ways to dealing with epistemic modalities. My research interests includes epistemic logics, modal logics and conditionals."
           imageUrl: "picture.jpeg"
           imageWidth: 160
           imageHeight: 160
